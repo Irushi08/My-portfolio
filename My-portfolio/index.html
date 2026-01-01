@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Irushi | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+    
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">My Portfolio</h2>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="theme-toggle" onclick="toggleTheme()">🌙</div>
+    </nav>
+</header>
+
+
+<section id="home" class="home">
+    <div class="home-content">
+        <img src="image01.png" class="profile-pic">
+        <h1>Hello, I'm <span>Irushi</span></h1>
+        <p>Web Developer | Designer</p>
+        <button onclick="scrollToContact()">Contact Me</button>
+    </div>
+</section>
+
+
+<section id="about" class="about">
+    <h2>About Me</h2><br>
+    <p>I’m Irushi, a beginner web developer from Sri Lanka, passionate about creating responsive and user-friendly websites using HTML, CSS, and JavaScript. 
+Continuously learning and improving through hands-on projects and real-world experience.
+    </p>
+</section>
+
+
+<section id="education" class="education">
+    <h2>Education</h2>
+
+    <div class="edu-container">
+
+        <div class="edu-box">
+            <h3>Undergraduate Student</h3>
+            <ul>
+                <li>Gampaha Wickramarachchi University of Indigenous Medicine</li>
+                <li>Following a degree in Biomedical Technology</li>
+            </ul>
+        </div>
+
+        <div class="edu-box">
+            <h3>Diploma</h3>
+            <ul>
+                <li>English Language</li>
+                <li>Information & Communication Technology (ICT)</li>
+                <li>2019 – 2021</li>
+            </ul>
+        </div>
+
+        <div class="edu-box">
+            <h3>GCE Advanced Level</h3>
+            <ul>
+                <li>A/Ganthiriyagama National College</li>
+                <li>Technology Stream</li>
+                <li>2020 - 2022</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+
+<section id="skills" class="skills">
+    <h2>Skills</h2><br>
+    <div class="skill-box">
+        <div>MS Office</div>
+        <div>HTML,CSS,JavaScript</div>
+        <div>GitHub</div>
+    </div>
+</section>
+
+
+<section id="projects" class="projects">
+    <h2>Projects</h2>
+
+    <div class="project-card">
+        <h3>TechCon 2025 Event Schedule</h3>
+        <p></p>
+        <div class="project-links">
+            <a href="https://delightful-eclair-20be77.netlify.app/" target="_blank">View project</a>
+        </div>
+    </div>
+</section>
+
+
+<section id="contact" class="contact">
+    <h2>Contact Me</h2><br>
+
+    <div class="contact-icons">
+        <a href="mailto:irushi@email.com">
+            <i class="fas fa-envelope"></i> irushikavindhya@gmail.com
+        </a>
+        <a href="tel:+94715970561">
+            <i class="fas fa-phone"></i> +94 71 560 6105
+        </a>
+    </div>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Message"></textarea>
+        <button type="submit">send</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2025 | All Rights Reserved</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
